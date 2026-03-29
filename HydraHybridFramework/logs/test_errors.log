@@ -1,0 +1,228 @@
+2026-03-28 13:02:48.716 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testGooglePageTitle
+2026-03-28 13:02:48.717 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Failure Message: null
+2026-03-28 13:02:48.800 [TestNG-test=Google Search Tests-1] ERROR com.hydra.utils.ScreenshotUtils - Failed to capture screenshot: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.154)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6ab6ef8b3c1de60bb71c60afb52b3f3d, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63849}, goog:processID: 5328, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63849/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6ab6ef8b3c1de60bb71c60afb52b3f3d
+2026-03-28 13:03:03.061 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BasePage - Element not visible: By.name: q
+2026-03-28 13:03:03.061 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BasePage - Failed to type text into element: By.name: q
+2026-03-28 13:03:03.063 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BasePage - Failed to search query: invalid session id
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0a4e4729faa24a85660740ee63f6a1fa, findElement {using=name, value=q}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59526}, goog:processID: 1192, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59526/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0a4e4729faa24a85660740ee63f6a1fa
+2026-03-28 13:03:03.065 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: testClearSearchBox - invalid session id
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0a4e4729faa24a85660740ee63f6a1fa, findElement {using=name, value=q}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59526}, goog:processID: 1192, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59526/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0a4e4729faa24a85660740ee63f6a1fa
+2026-03-28 13:03:03.068 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testClearSearchBox
+2026-03-28 13:03:03.068 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Failure Message: invalid session id
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0a4e4729faa24a85660740ee63f6a1fa, findElement {using=name, value=q}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59526}, goog:processID: 1192, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59526/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0a4e4729faa24a85660740ee63f6a1fa
+2026-03-28 13:03:03.072 [TestNG-test=Google Search Tests-1] ERROR com.hydra.utils.ScreenshotUtils - Failed to capture screenshot: invalid session id
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0a4e4729faa24a85660740ee63f6a1fa, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59526}, goog:processID: 1192, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59526/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0a4e4729faa24a85660740ee63f6a1fa
+2026-03-28 13:03:20.067 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testLoginPageDisplay
+2026-03-28 13:03:20.068 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Failure Message: Login page should be displayed expected [true] but found [false]
+2026-03-28 13:03:40.731 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BasePage - Element not visible: By.id: username
+2026-03-28 13:03:40.732 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BasePage - Failed to type text into element: By.id: username
+2026-03-28 13:03:40.733 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: testSuccessfulLogin - invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=146.0.7680.154)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [25c099ca59be17c4db41069b11183df1, findElement {using=id, value=username}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52640}, goog:processID: 26836, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52640/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 25c099ca59be17c4db41069b11183df1
+2026-03-28 13:03:40.740 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testSuccessfulLogin
+2026-03-28 13:03:40.740 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Failure Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=146.0.7680.154)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [25c099ca59be17c4db41069b11183df1, findElement {using=id, value=username}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52640}, goog:processID: 26836, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52640/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 25c099ca59be17c4db41069b11183df1
+2026-03-28 13:03:41.061 [TestNG-test=Login Page Tests-1] ERROR com.hydra.utils.ScreenshotUtils - Failed to capture screenshot: invalid session id
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [25c099ca59be17c4db41069b11183df1, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52640}, goog:processID: 26836, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52640/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 25c099ca59be17c4db41069b11183df1
+2026-03-28 13:03:53.341 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BasePage - Element not visible: By.id: username
+2026-03-28 13:03:53.342 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BasePage - Failed to type text into element: By.id: username
+2026-03-28 13:03:53.343 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: testLoginWithInvalidCredentials - invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=146.0.7680.154)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [8abd1907945578c97086e4ca95978427, findElement {using=id, value=username}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50527}, goog:processID: 19564, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50527/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8abd1907945578c97086e4ca95978427
+2026-03-28 13:03:53.347 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testLoginWithInvalidCredentials
+2026-03-28 13:03:53.348 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Failure Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=146.0.7680.154)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [8abd1907945578c97086e4ca95978427, findElement {using=id, value=username}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50527}, goog:processID: 19564, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50527/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8abd1907945578c97086e4ca95978427
+2026-03-28 13:03:53.726 [TestNG-test=Login Page Tests-1] ERROR com.hydra.utils.ScreenshotUtils - Failed to capture screenshot: invalid session id
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [8abd1907945578c97086e4ca95978427, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50527}, goog:processID: 19564, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50527/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8abd1907945578c97086e4ca95978427
+2026-03-28 13:04:02.936 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BasePage - Element not clickable: By.id: remember_me
+2026-03-28 13:04:02.936 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BasePage - Failed to click on element: By.id: remember_me
+2026-03-28 13:04:02.936 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: testRememberMeCheckbox - invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=146.0.7680.154)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b124ffcf83af2198cedceeb70891178c, findElement {using=id, value=remember_me}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55244}, goog:processID: 19068, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55244/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b124ffcf83af2198cedceeb70891178c
+2026-03-28 13:04:02.938 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testRememberMeCheckbox
+2026-03-28 13:04:02.940 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Failure Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=146.0.7680.154)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b124ffcf83af2198cedceeb70891178c, findElement {using=id, value=remember_me}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55244}, goog:processID: 19068, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55244/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b124ffcf83af2198cedceeb70891178c
+2026-03-28 13:04:03.201 [TestNG-test=Login Page Tests-1] ERROR com.hydra.utils.ScreenshotUtils - Failed to capture screenshot: invalid session id
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b124ffcf83af2198cedceeb70891178c, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55244}, goog:processID: 19068, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55244/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b124ffcf83af2198cedceeb70891178c
+2026-03-28 13:04:10.830 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BasePage - Element not clickable: By.linkText: Forgot Password
+2026-03-28 13:04:10.830 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BasePage - Failed to click on element: By.linkText: Forgot Password
+2026-03-28 13:04:10.830 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: testForgotPasswordLink - invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=146.0.7680.154)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0b9bde1138bbcaf6bccdb1fd33634c76, findElement {using=link text, value=Forgot Password}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55102}, goog:processID: 8368, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55102/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0b9bde1138bbcaf6bccdb1fd33634c76
+2026-03-28 13:04:10.834 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testForgotPasswordLink
+2026-03-28 13:04:10.834 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Failure Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=146.0.7680.154)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0b9bde1138bbcaf6bccdb1fd33634c76, findElement {using=link text, value=Forgot Password}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55102}, goog:processID: 8368, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55102/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0b9bde1138bbcaf6bccdb1fd33634c76
+2026-03-28 13:04:11.068 [TestNG-test=Login Page Tests-1] ERROR com.hydra.utils.ScreenshotUtils - Failed to capture screenshot: invalid session id
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0b9bde1138bbcaf6bccdb1fd33634c76, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55102}, goog:processID: 8368, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55102/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0b9bde1138bbcaf6bccdb1fd33634c76
+2026-03-28 13:04:57.978 [TestNG-test=Smoke Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testLoginPageDisplay
+2026-03-28 13:04:57.979 [TestNG-test=Smoke Tests-1] ERROR com.hydra.base.BaseTest - Failure Message: Login page should be displayed expected [true] but found [false]
+2026-03-29 13:41:47.783 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testGoogleSearch
+2026-03-29 13:42:10.989 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testSearchBox
+2026-03-29 13:42:28.111 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testSuccessfulLogin
+2026-03-29 13:42:52.897 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: element not interactable
+  (Session info: chrome=146.0.7680.165)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2a56313e795a18a21b098c095296d8c0, sendKeysToElement {id=f.C7CF4A0252E2879624D40FC03B119823.d.85F645F91F32D6CDAC9C41B267DBEFE8.e.8, value=[Ljava.lang.CharSequence;@418e6aa5}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.165, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\dv4inrr\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60901}, goog:processID: 63224, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60901/devtoo..., se:cdpVersion: 146.0.7680.165, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (2a56313e795a18a21b098c095296d8c0)] -> name: q]
+Session ID: 2a56313e795a18a21b098c095296d8c0
+2026-03-29 13:42:52.899 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testParameterizedSearch
+2026-03-29 13:42:59.552 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: element not interactable
+  (Session info: chrome=146.0.7680.165)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [981e78d7db1de4e632f58c72024a9bf3, sendKeysToElement {id=f.A91D9177CFD4BE0E00ADF9FC55E69C25.d.6371E28F3C32069EEEC3977516778825.e.8, value=[Ljava.lang.CharSequence;@3803e8f1}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.165, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\dv4inrr\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59498}, goog:processID: 40716, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59498/devtoo..., se:cdpVersion: 146.0.7680.165, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (981e78d7db1de4e632f58c72024a9bf3)] -> name: q]
+Session ID: 981e78d7db1de4e632f58c72024a9bf3
+2026-03-29 13:42:59.554 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testWithParameters
+2026-03-29 13:43:26.164 [TestNG-test=Smoke Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testGoogleSearch
+2026-03-29 13:46:30.005 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testGoogleSearch
+2026-03-29 13:47:03.024 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testSearchBox
+2026-03-29 13:48:12.404 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: element not interactable
+  (Session info: chrome=146.0.7680.165)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0c721cb4320576c5f3fc713f9d2f838e, sendKeysToElement {id=f.E9EAEE20798D4F8F795E3FF8870E10AB.d.566522D42B4E27328FA2AADF660FFBD1.e.8, value=[Ljava.lang.CharSequence;@61e78680}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.165, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\dv4inrr\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58851}, goog:processID: 63516, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58851/devtoo..., se:cdpVersion: 146.0.7680.165, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (0c721cb4320576c5f3fc713f9d2f838e)] -> name: q]
+Session ID: 0c721cb4320576c5f3fc713f9d2f838e
+2026-03-29 13:48:12.406 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testWithParameters
+2026-03-29 13:48:39.025 [TestNG-test=Smoke Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testGoogleSearch
+2026-03-29 13:49:33.913 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testGoogleSearch
+2026-03-29 13:50:06.231 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testSearchBox
+2026-03-29 13:50:59.754 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: element not interactable
+  (Session info: chrome=146.0.7680.165)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [630ef1f53fd61294f2ae9b224adce3db, sendKeysToElement {id=f.B1EE1F485C85CB41D7F60BFD930FD4C6.d.888ADEE9129C442555D1680F9508A3AD.e.19, value=[Ljava.lang.CharSequence;@4584bcde}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.165, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\dv4inrr\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58749}, goog:processID: 30472, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58749/devtoo..., se:cdpVersion: 146.0.7680.165, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (630ef1f53fd61294f2ae9b224adce3db)] -> name: q]
+Session ID: 630ef1f53fd61294f2ae9b224adce3db
+2026-03-29 13:50:59.757 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testParameterizedSearch
+2026-03-29 13:51:17.031 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: element not interactable
+  (Session info: chrome=146.0.7680.165)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [023118d59f2daf2ae0ae7a46ef76fba6, sendKeysToElement {id=f.41E127E763EE6FE8172A771059C23D6C.d.5EA6E80833EAB84CDA379B526FE89482.e.21, value=[Ljava.lang.CharSequence;@4d1c4342}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.165, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\dv4inrr\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52964}, goog:processID: 56904, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52964/devtoo..., se:cdpVersion: 146.0.7680.165, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (023118d59f2daf2ae0ae7a46ef76fba6)] -> name: q]
+Session ID: 023118d59f2daf2ae0ae7a46ef76fba6
+2026-03-29 13:51:17.033 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testWithParameters
+2026-03-29 13:51:27.631 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: element not interactable
+  (Session info: chrome=146.0.7680.165)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [847add93633bf253006a6f466a13dcfc, sendKeysToElement {id=f.C8C8ED1B45D7114F0CB4600919B82909.d.3436D4E74B8EE0F58B8C3D689BC22FD5.e.21, value=[Ljava.lang.CharSequence;@398414aa}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.165, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\dv4inrr\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50776}, goog:processID: 80304, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50776/devtoo..., se:cdpVersion: 146.0.7680.165, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (847add93633bf253006a6f466a13dcfc)] -> name: q]
+Session ID: 847add93633bf253006a6f466a13dcfc
+2026-03-29 13:51:27.638 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testParameterizedSearch
+2026-03-29 13:51:41.960 [TestNG-test=Smoke Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testGoogleSearch

@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hydra Hybrid Framework — Report</title>
+  <style>
+    /* ── Reset & Base ── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #0f1117;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    /* ── Sidebar ── */
+    .sidebar {
+      position: fixed; top: 0; left: 0;
+      width: 240px; height: 100vh;
+      background: #161b27;
+      border-right: 1px solid #2d3748;
+      overflow-y: auto;
+      z-index: 100;
+      padding-bottom: 2rem;
+    }
+    .sidebar-logo {
+      padding: 1.5rem 1.25rem 1rem;
+      border-bottom: 1px solid #2d3748;
+    }
+    .sidebar-logo .logo-badge {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      padding: 0.4rem 0.8rem; border-radius: 8px;
+      font-weight: 700; font-size: 1rem; color: #fff;
+      margin-bottom: 0.4rem;
+    }
+    .sidebar-logo p { font-size: 0.7rem; color: #718096; }
+    .nav-section { padding: 1rem 0 0; }
+    .nav-label {
+      font-size: 0.65rem; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase; color: #4a5568;
+      padding: 0.4rem 1.25rem;
+    }
+    .nav-item {
+      display: flex; align-items: center; gap: 0.6rem;
+      padding: 0.55rem 1.25rem;
+      color: #a0aec0; text-decoration: none;
+      font-size: 0.82rem; transition: all 0.2s;
+      border-left: 3px solid transparent;
+    }
+    .nav-item:hover, .nav-item.active {
+      color: #e2e8f0; background: #1e2535;
+      border-left-color: #667eea;
+    }
+    .nav-icon { font-size: 0.9rem; width: 16px; text-align: center; }
+
+    /* ── Main Content ── */
+    .main { margin-left: 240px; padding: 2rem 2.5rem; max-width: 1200px; }
+
+    /* ── Hero ── */
+    .hero {
+      background: linear-gradient(135deg, #1a1f35 0%, #161b27 100%);
+      border: 1px solid #2d3748; border-radius: 16px;
+      padding: 3rem; margin-bottom: 2rem; position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; top: -50px; right: -50px;
+      width: 300px; height: 300px;
+      background: radial-gradient(circle, rgba(102,126,234,0.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      background: rgba(102,126,234,0.15); border: 1px solid rgba(102,126,234,0.3);
+      color: #a78bfa; padding: 0.3rem 0.8rem; border-radius: 20px;
+      font-size: 0.75rem; font-weight: 600; margin-bottom: 1rem;
+    }
+    .hero h1 {
+      font-size: 2.4rem; font-weight: 800;
+      background: linear-gradient(135deg, #e2e8f0 0%, #a78bfa 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text; margin-bottom: 0.75rem;
+    }
+    .hero p { color: #a0aec0; font-size: 1rem; max-width: 600px; margin-bottom: 1.5rem; }
+    .hero-meta { display: flex; gap: 2rem; flex-wrap: wrap; }
+    .hero-meta-item { display: flex; flex-direction: column; }
+    .hero-meta-item .label { font-size: 0.7rem; color: #4a5568; text-transform: uppercase; letter-spacing: 0.05em; }
+    .hero-meta-item .value { font-size: 0.9rem; color: #e2e8f0; font-weight: 600; }
+
+    /* ── Section ── */
+    .section { margin-bottom: 3rem; }
+    .section-header { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem; }
+    .section-icon {
+      width: 36px; height: 36px; border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1rem;
+    }
+    .icon-blue   { background: rgba(102,126,234,0.15); color: #667eea; }
+    .icon-green  { background: rgba(72,187,120,0.15);  color: #48bb78; }
+    .icon-purple { background: rgba(159,122,234,0.15); color: #9f7aea; }
+    .icon-orange { background: rgba(237,137,54,0.15);  color: #ed8936; }
+    .icon-red    { background: rgba(245,101,101,0.15); color: #f56565; }
+    .icon-teal   { background: rgba(56,178,172,0.15);  color: #38b2ac; }
+    .icon-pink   { background: rgba(237,100,166,0.15); color: #ed64a6; }
+    .section-header h2 { font-size: 1.25rem; font-weight: 700; color: #e2e8f0; }
+    .section-header p  { font-size: 0.8rem; color: #718096; margin-top: 0.1rem; }
+
+    /* ── Cards Grid ── */
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
+    .card {
+      background: #161b27; border: 1px solid #2d3748;
+      border-radius: 12px; padding: 1.25rem;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .card:hover { border-color: #4a5568; transform: translateY(-2px); }
+    .card-icon { font-size: 1.6rem; margin-bottom: 0.75rem; }
+    .card h3 { font-size: 0.9rem; font-weight: 700; color: #e2e8f0; margin-bottom: 0.3rem; }
+    .card p  { font-size: 0.75rem; color: #718096; }
+    .card .version {
+      display: inline-block; margin-top: 0.5rem;
+      background: rgba(102,126,234,0.1); border: 1px solid rgba(102,126,234,0.2);
+      color: #a78bfa; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.7rem;
+    }
+
+    /* ── Stat Cards ── */
+    .stats-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+    .stat-card {
+      background: #161b27; border: 1px solid #2d3748;
+      border-radius: 12px; padding: 1.25rem; text-align: center;
+    }
+    .stat-number { font-size: 2rem; font-weight: 800; }
+    .stat-label  { font-size: 0.75rem; color: #718096; margin-top: 0.2rem; }
+    .stat-green  { color: #48bb78; }
+    .stat-blue   { color: #667eea; }
+    .stat-purple { color: #9f7aea; }
+    .stat-orange { color: #ed8936; }
+
+    /* ── Architecture Diagram ── */
+    .arch-diagram {
+      background: #161b27; border: 1px solid #2d3748;
+      border-radius: 12px; padding: 2rem;
+    }
+    .arch-layer {
+      border: 1px solid #2d3748; border-radius: 10px;
+      padding: 1rem 1.5rem; margin-bottom: 0.6rem;
+      position: relative;
+    }
+    .arch-layer-label {
+      font-size: 0.65rem; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase; margin-bottom: 0.75rem;
+    }
+    .arch-boxes { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+    .arch-box {
+      padding: 0.4rem 0.85rem; border-radius: 6px;
+      font-size: 0.78rem; font-weight: 600;
+    }
+    .layer-1 { border-color: rgba(102,126,234,0.3); background: rgba(102,126,234,0.04); }
+    .layer-1 .arch-layer-label { color: #667eea; }
+    .layer-1 .arch-box { background: rgba(102,126,234,0.12); color: #a3b3f7; border: 1px solid rgba(102,126,234,0.2); }
+    .layer-2 { border-color: rgba(72,187,120,0.3); background: rgba(72,187,120,0.04); }
+    .layer-2 .arch-layer-label { color: #48bb78; }
+    .layer-2 .arch-box { background: rgba(72,187,120,0.12); color: #9ae6b4; border: 1px solid rgba(72,187,120,0.2); }
+    .layer-3 { border-color: rgba(237,137,54,0.3); background: rgba(237,137,54,0.04); }
+    .layer-3 .arch-layer-label { color: #ed8936; }
+    .layer-3 .arch-box { background: rgba(237,137,54,0.12); color: #fbd38d; border: 1px solid rgba(237,137,54,0.2); }
+    .layer-4 { border-color: rgba(159,122,234,0.3); background: rgba(159,122,234,0.04); }
+    .layer-4 .arch-layer-label { color: #9f7aea; }
+    .layer-4 .arch-box { background: rgba(159,122,234,0.12); color: #d6bcfa; border: 1px solid rgba(159,122,234,0.2); }
+    .arch-arrow { text-align: center; color: #4a5568; font-size: 1.2rem; margin: 0.1rem 0; }
+
+    /* ── File Tree ── */
+    .file-tree {
+      background: #161b27; border: 1px solid #2d3748;
+      border-radius: 12px; padding: 1.5rem; font-family: 'Consolas', monospace;
+      font-size: 0.8rem; line-height: 2;
+    }
+    .tree-folder { color: #fbd38d; }
+    .tree-file-java  { color: #f6ad55; }
+    .tree-file-xml   { color: #68d391; }
+    .tree-file-prop  { color: #76e4f7; }
+    .tree-file-json  { color: #fc8181; }
+    .tree-file-other { color: #a0aec0; }
+    .tree-indent     { color: #4a5568; }
+
+    /* ── Table ── */
+    .table-wrap {
+      background: #161b27; border: 1px solid #2d3748;
+      border-radius: 12px; overflow: hidden;
+    }
+    table { width: 100%; border-collapse: collapse; }
+    thead tr { background: #1a2035; }
+    th {
+      padding: 0.85rem 1rem; text-align: left;
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em;
+      text-transform: uppercase; color: #718096;
+      border-bottom: 1px solid #2d3748;
+    }
+    td {
+      padding: 0.85rem 1rem; font-size: 0.82rem; color: #cbd5e0;
+      border-bottom: 1px solid #1a2035;
+    }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: #1a2035; }
+
+    /* ── Badges ── */
+    .badge {
+      display: inline-flex; align-items: center; gap: 0.25rem;
+      padding: 0.2rem 0.6rem; border-radius: 20px;
+      font-size: 0.7rem; font-weight: 600;
+    }
+    .badge-pass   { background: rgba(72,187,120,0.15);  color: #48bb78; border: 1px solid rgba(72,187,120,0.3); }
+    .badge-skip   { background: rgba(237,137,54,0.15);  color: #ed8936; border: 1px solid rgba(237,137,54,0.3); }
+    .badge-smoke  { background: rgba(102,126,234,0.15); color: #667eea; border: 1px solid rgba(102,126,234,0.3); }
+    .badge-login  { background: rgba(237,100,166,0.15); color: #ed64a6; border: 1px solid rgba(237,100,166,0.3); }
+    .badge-google { background: rgba(56,178,172,0.15);  color: #38b2ac; border: 1px solid rgba(56,178,172,0.3); }
+    .badge-info   { background: rgba(159,122,234,0.15); color: #9f7aea; border: 1px solid rgba(159,122,234,0.3); }
+
+    /* ── Code Block ── */
+    .code-block {
+      background: #0d1117; border: 1px solid #2d3748;
+      border-radius: 10px; padding: 1.25rem;
+      font-family: 'Consolas', monospace; font-size: 0.8rem;
+      color: #a0aec0; overflow-x: auto; line-height: 1.8;
+    }
+    .code-block .kw  { color: #c678dd; }
+    .code-block .cls { color: #e5c07b; }
+    .code-block .fn  { color: #61afef; }
+    .code-block .str { color: #98c379; }
+    .code-block .cm  { color: #5c6370; font-style: italic; }
+    .code-block .an  { color: #e06c75; }
+
+    /* ── Two Column ── */
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+    @media (max-width: 900px) { .two-col { grid-template-columns: 1fr; } }
+
+    /* ── Config Row ── */
+    .config-item {
+      display: flex; align-items: flex-start; gap: 1rem;
+      padding: 0.85rem 1rem; border-bottom: 1px solid #1a2035;
+    }
+    .config-item:last-child { border-bottom: none; }
+    .config-key {
+      font-family: 'Consolas', monospace; font-size: 0.78rem;
+      color: #76e4f7; min-width: 160px;
+    }
+    .config-val { font-size: 0.78rem; color: #718096; }
+    .config-val strong { color: #a0aec0; display: block; }
+
+    /* ── Flow Steps ── */
+    .flow { display: flex; gap: 0; flex-wrap: wrap; margin: 0.5rem 0; }
+    .flow-step {
+      display: flex; align-items: center; gap: 0.5rem;
+      background: #1a2035; border: 1px solid #2d3748;
+      padding: 0.5rem 1rem; border-radius: 0;
+      font-size: 0.78rem; color: #a0aec0;
+    }
+    .flow-step:first-child { border-radius: 8px 0 0 8px; }
+    .flow-step:last-child  { border-radius: 0 8px 8px 0; }
+    .flow-step .num {
+      width: 20px; height: 20px; border-radius: 50%;
+      background: #667eea; color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 0.65rem; font-weight: 700; flex-shrink: 0;
+    }
+    .flow-arrow { color: #4a5568; font-size: 1rem; align-self: center; padding: 0 0.1rem; }
+
+    /* ── Method List ── */
+    .method-list { display: flex; flex-direction: column; gap: 0.5rem; }
+    .method-item {
+      display: flex; align-items: flex-start; gap: 0.75rem;
+      padding: 0.65rem 0.85rem;
+      background: #1a2035; border-radius: 8px;
+      border: 1px solid #2d3748;
+    }
+    .method-sig {
+      font-family: 'Consolas', monospace; font-size: 0.76rem;
+      color: #61afef; min-width: 260px; flex-shrink: 0;
+    }
+    .method-desc { font-size: 0.76rem; color: #718096; }
+
+    /* ── Footer ── */
+    .footer {
+      margin-top: 4rem; padding: 2rem;
+      border-top: 1px solid #2d3748;
+      text-align: center; color: #4a5568; font-size: 0.78rem;
+    }
+
+    /* ── Scrollbar ── */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #0f1117; }
+    ::-webkit-scrollbar-thumb { background: #2d3748; border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: #4a5568; }
+
+    /* ── Progress Bar ── */
+    .progress-bar-wrap {
+      background: #1a2035; border-radius: 100px;
+      height: 8px; overflow: hidden; margin-top: 0.4rem;
+    }
+    .progress-bar {
+      height: 100%; border-radius: 100px;
+      background: linear-gradient(90deg, #667eea, #48bb78);
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════ SIDEBAR ═══════════════════════════ -->
+<nav class="sidebar">
+  <div class="sidebar-logo">
+    <div class="logo-badge">⚡ Hydra</div>
+    <p>Hybrid Test Automation Framework</p>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-label">Overview</div>
+    <a href="#overview"    class="nav-item"><span class="nav-icon">🏠</span> Overview</a>
+    <a href="#stats"       class="nav-item"><span class="nav-icon">📊</span> At a Glance</a>
+    <a href="#techstack"   class="nav-item"><span class="nav-icon">🔧</span> Tech Stack</a>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-label">Design</div>
+    <a href="#architecture" class="nav-item"><span class="nav-icon">🏗️</span> Architecture</a>
+    <a href="#structure"    class="nav-item"><span class="nav-icon">📁</span> Project Structure</a>
+    <a href="#components"   class="nav-item"><span class="nav-icon">🧩</span> Components</a>
+    <a href="#flow"         class="nav-item"><span class="nav-icon">🔄</span> Execution Flow</a>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-label">Tests</div>
+    <a href="#testcases"  class="nav-item"><span class="nav-icon">✅</span> Test Cases</a>
+    <a href="#basepage"   class="nav-item"><span class="nav-icon">📄</span> BasePage API</a>
+    <a href="#config"     class="nav-item"><span class="nav-icon">⚙️</span> Configuration</a>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-label">Usage</div>
+    <a href="#howtorun"  class="nav-item"><span class="nav-icon">▶️</span> How to Run</a>
+    <a href="#extend"    class="nav-item"><span class="nav-icon">➕</span> How to Extend</a>
+    <a href="#outputs"   class="nav-item"><span class="nav-icon">📋</span> Outputs</a>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════ MAIN ═══════════════════════════ -->
+<main class="main">
+
+  <!-- ── HERO ── -->
+  <section id="overview" class="hero">
+    <div class="hero-badge">⚡ v1.0.0 &nbsp;·&nbsp; March 2026</div>
+    <h1>Hydra Hybrid Framework</h1>
+    <p>A structured, clean Selenium WebDriver test automation framework built on the Page Object Model pattern with TestNG, Log4j2, and automatic WebDriver management.</p>
+    <div class="hero-meta">
+      <div class="hero-meta-item"><span class="label">Language</span><span class="value">Java 11</span></div>
+      <div class="hero-meta-item"><span class="label">Selenium</span><span class="value">4.15.0</span></div>
+      <div class="hero-meta-item"><span class="label">TestNG</span><span class="value">7.7.1</span></div>
+      <div class="hero-meta-item"><span class="label">Build</span><span class="value">Maven</span></div>
+      <div class="hero-meta-item"><span class="label">Pattern</span><span class="value">POM</span></div>
+      <div class="hero-meta-item"><span class="label">Browsers</span><span class="value">Chrome · Firefox · Edge</span></div>
+    </div>
+  </section>
+
+  <!-- ── AT A GLANCE ── -->
+  <section id="stats" class="section">
+    <div class="section-header">
+      <div class="section-icon icon-blue">📊</div>
+      <div><h2>At a Glance</h2><p>Current framework snapshot</p></div>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-card"><div class="stat-number stat-green">5</div><div class="stat-label">Active Tests</div></div>
+      <div class="stat-card"><div class="stat-number stat-blue">2</div><div class="stat-label">Page Objects</div></div>
+      <div class="stat-card"><div class="stat-number stat-purple">4</div><div class="stat-label">Test Classes</div></div>
+      <div class="stat-card"><div class="stat-number stat-orange">3</div><div class="stat-label">Test Suites</div></div>
+      <div class="stat-card"><div class="stat-number stat-green">100%</div><div class="stat-label">Pass Rate</div></div>
+      <div class="stat-card"><div class="stat-number stat-blue">3</div><div class="stat-label">Browsers Supported</div></div>
+    </div>
+
+    <!-- Pass rate bar -->
+    <div class="table-wrap" style="padding:1.25rem 1.5rem;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.4rem;">
+        <span style="font-size:0.82rem;color:#a0aec0;font-weight:600;">Overall Test Pass Rate</span>
+        <span style="font-size:0.82rem;color:#48bb78;font-weight:700;">5 / 5 Passing</span>
+      </div>
+      <div class="progress-bar-wrap"><div class="progress-bar" style="width:100%"></div></div>
+    </div>
+  </section>
+
+  <!-- ── TECH STACK ── -->
+  <section id="techstack" class="section">
+    <div class="section-header">
+      <div class="section-icon icon-orange">🔧</div>
+      <div><h2>Tech Stack</h2><p>Libraries and tools used in the framework</p></div>
+    </div>
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-icon">☕</div>
+        <h3>Java</h3>
+        <p>Primary language. Object-oriented, strongly typed.</p>
+        <span class="version">JDK 11</span>
+      </div>
+      <div class="card">
+        <div class="card-icon">🌐</div>
+        <h3>Selenium WebDriver</h3>
+        <p>Browser automation — clicks, inputs, navigation.</p>
+        <span class="version">4.15.0</span>
+      </div>
+      <div class="card">
+        <div class="card-icon">🧪</div>
+        <h3>TestNG</h3>
+        <p>Test framework — annotations, suites, priorities.</p>
+        <span class="version">7.7.1</span>
+      </div>
+      <div class="card">
+        <div class="card-icon">🚗</div>
+        <h3>WebDriverManager</h3>
+        <p>Auto-downloads the correct ChromeDriver version.</p>
+        <span class="version">5.6.2</span>
+      </div>
+      <div class="card">
+        <div class="card-icon">📝</div>
+        <h3>Log4j2</h3>
+        <p>Structured logging to console and multiple files.</p>
+        <span class="version">2.21.1</span>
+      </div>
+      <div class="card">
+        <div class="card-icon">📦</div>
+        <h3>Maven</h3>
+        <p>Build tool — dependency management, test execution.</p>
+        <span class="version">3.6+</span>
+      </div>
+      <div class="card">
+        <div class="card-icon">📁</div>
+        <h3>Apache Commons IO</h3>
+        <p>File utilities used for saving screenshots.</p>
+        <span class="version">2.11.0</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ARCHITECTURE ── -->
+  <section id="architecture" class="section">
+    <div class="section-header">
+      <div class="section-icon icon-purple">🏗️</div>
+      <div><h2>Framework Architecture</h2><p>Layered design — each layer has a single responsibility</p></div>
+    </div>
+    <div class="arch-diagram">
+      <div class="arch-layer layer-1">
+        <div class="arch-layer-label">🧪 Test Layer — What to test</div>
+        <div class="arch-boxes">
+          <div class="arch-box">GoogleSearchTest</div>
+          <div class="arch-box">LoginPageTest</div>
+          <div class="arch-box">DataDrivenTest</div>
+          <div class="arch-box">ParameterizedTest</div>
+        </div>
+      </div>
+      <div class="arch-arrow">▼</div>
+      <div class="arch-layer layer-2">
+        <div class="arch-layer-label">📄 Page Object Layer — How to interact</div>
+        <div class="arch-boxes">
+          <div class="arch-box">GoogleHomePage</div>
+          <div class="arch-box">LoginPage</div>
+          <div class="arch-box">BasePage (parent)</div>
+        </div>
+      </div>
+      <div class="arch-arrow">▼</div>
+      <div class="arch-layer layer-3">
+        <div class="arch-layer-label">⚙️ Core / Infrastructure Layer — Shared services</div>
+        <div class="arch-boxes">
+          <div class="arch-box">BaseTest</div>
+          <div class="arch-box">WebDriverFactory</div>
+          <div class="arch-box">ConfigManager</div>
+          <div class="arch-box">ScreenshotUtils</div>
+        </div>
+      </div>
+      <div class="arch-arrow">▼</div>
+      <div class="arch-layer layer-4">
+        <div class="arch-layer-label">🔩 External / Config Layer — Outside inputs</div>
+        <div class="arch-boxes">
+          <div class="arch-box">config.properties</div>
+          <div class="arch-box">testng.xml</div>
+          <div class="arch-box">log4j2.xml</div>
+          <div class="arch-box">Chrome / Firefox / Edge</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:1.5rem;padding:1rem 1.25rem;background:#161b27;border:1px solid #2d3748;border-radius:10px;">
+      <p style="font-size:0.82rem;color:#a0aec0;line-height:1.8;">
+        <strong style="color:#e2e8f0;">Design Principle:</strong>
+        Tests only call Page Object methods. Page Objects only use BasePage methods. BasePage wraps raw Selenium.
+        No test ever calls Selenium directly — this means if a locator changes, you fix it in <em>one place only</em>.
+      </p>
+    </div>
+  </section>
+
+  <!-- ── PROJECT STRUCTURE ── -->
+  <section id="structure" class="section">
+    <div class="section-header">
+      <div class="section-icon icon-teal">📁</div>
+      <div><h2>Project Structure</h2><p>Every file and what it does</p></div>
+    </div>
+    <div class="file-tree">
+<span class="tree-folder">HydraHybridFramework/</span><br>
+<span class="tree-indent">├── </span><span class="tree-file-xml">pom.xml</span><span style="color:#4a5568">                          Maven build config, all dependencies</span><br>
+<span class="tree-indent">├── </span><span class="tree-file-xml">testng.xml</span><span style="color:#4a5568">                       Defines which tests to run and in what order</span><br>
+<span class="tree-indent">├── </span><span class="tree-file-other">README.md</span><span style="color:#4a5568">                        Setup and usage documentation</span><br>
+<span class="tree-indent">├── </span><span class="tree-folder">logs/</span><span style="color:#4a5568">                            Auto-generated test execution logs</span><br>
+<span class="tree-indent">├── </span><span class="tree-folder">screenshots/</span><span style="color:#4a5568">                     Auto-saved screenshots on test failure</span><br>
+<span class="tree-indent">└── </span><span class="tree-folder">src/</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;├── </span><span class="tree-folder">main/java/com/hydra/</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;├── </span><span class="tree-folder">base/</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;├── </span><span class="tree-file-java">BasePage.java</span><span style="color:#4a5568">            All Selenium actions (click, type, wait...)</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;├── </span><span class="tree-file-java">BaseTest.java</span><span style="color:#4a5568">            @BeforeMethod / @AfterMethod setup &amp; teardown</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;└── </span><span class="tree-file-java">WebDriverFactory.java</span><span style="color:#4a5568">    Creates Chrome / Firefox / Edge driver instances</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;├── </span><span class="tree-folder">config/</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;└── </span><span class="tree-file-java">ConfigManager.java</span><span style="color:#4a5568">       Thread-safe singleton, reads config.properties</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;├── </span><span class="tree-folder">pages/</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;├── </span><span class="tree-file-java">GoogleHomePage.java</span><span style="color:#4a5568">      Locators &amp; actions for Google homepage</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;└── </span><span class="tree-file-java">LoginPage.java</span><span style="color:#4a5568">           Locators &amp; actions for login page</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;└── </span><span class="tree-folder">utils/</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── </span><span class="tree-file-java">ScreenshotUtils.java</span><span style="color:#4a5568">     Captures PNG screenshots on test failure</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;└── </span><span class="tree-folder">test/</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── </span><span class="tree-folder">java/com/hydra/tests/</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;├── </span><span class="tree-file-java">LoginPageTest.java</span><span style="color:#4a5568">       3 active login test cases</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;├── </span><span class="tree-file-java">GoogleSearchTest.java</span><span style="color:#4a5568">    1 active Google test, 2 excluded</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;├── </span><span class="tree-file-java">DataDrivenTest.java</span><span style="color:#4a5568">      @DataProvider example (not in suite)</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;└── </span><span class="tree-file-java">ParameterizedTest.java</span><span style="color:#4a5568">   @Parameters example (not in suite)</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── </span><span class="tree-folder">resources/</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── </span><span class="tree-file-prop">properties/config.properties</span><span style="color:#4a5568">  Browser, timeouts, paths</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── </span><span class="tree-file-json">testdata/testdata.json</span><span style="color:#4a5568">        Sample test data</span><br>
+<span class="tree-indent">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── </span><span class="tree-file-xml">log4j2.xml</span><span style="color:#4a5568">                    Logging configuration</span><br>
+    </div>
+  </section>
+
+  <!-- ── COMPONENTS ── -->
+  <section id="components" class="section">
+    <div class="section-header">
+      <div class="section-icon icon-pink">🧩</div>
+      <div><h2>Framework Components</h2><p>What each class does and why it exists</p></div>
+    </div>
+    <div class="two-col">
+
+      <!-- BasePage -->
+      <div class="table-wrap" style="padding:1.25rem;">
+        <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.85rem;">
+          <span style="background:rgba(102,126,234,0.15);color:#667eea;padding:0.25rem 0.6rem;border-radius:6px;font-size:0.72rem;font-weight:700;">BASE</span>
+          <span style="font-weight:700;color:#e2e8f0;">BasePage.java</span>
+        </div>
+        <p style="font-size:0.78rem;color:#718096;margin-bottom:0.75rem;">Parent class for all page objects. Wraps every raw Selenium call so page objects stay clean. All actions use <code style="color:#76e4f7">WebDriverWait</code> — no raw finds.</p>
+        <div style="font-size:0.75rem;color:#a0aec0;">
+          ✔ Click with wait &nbsp; ✔ Type with clear &nbsp; ✔ Get text/attribute<br>
+          ✔ Element visibility checks &nbsp; ✔ Navigation &nbsp; ✔ JS helpers<br>
+          ✔ waitForUrlContains &nbsp; ✔ ScrollToElement
+        </div>
+      </div>
+
+      <!-- BaseTest -->
+      <div class="table-wrap" style="padding:1.25rem;">
+        <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.85rem;">
+          <span style="background:rgba(72,187,120,0.15);color:#48bb78;padding:0.25rem 0.6rem;border-radius:6px;font-size:0.72rem;font-weight:700;">BASE</span>
+          <span style="font-weight:700;color:#e2e8f0;">BaseTest.java</span>
+        </div>
+        <p style="font-size:0.78rem;color:#718096;margin-bottom:0.75rem;">Parent class for all test classes. Handles browser open/close automatically via TestNG hooks so no test ever needs to manage the driver lifecycle.</p>
+        <div style="font-size:0.75rem;color:#a0aec0;">
+          ✔ @BeforeMethod — opens browser from config<br>
+          ✔ @AfterMethod — takes screenshot on failure<br>
+          ✔ @AfterMethod — closes browser<br>
+          ✔ Accepts browser override from testng.xml
+        </div>
+      </div>
+
+      <!-- WebDriverFactory -->
+      <div class="table-wrap" style="padding:1.25rem;">
+        <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.85rem;">
+          <span style="background:rgba(237,137,54,0.15);color:#ed8936;padding:0.25rem 0.6rem;border-radius:6px;font-size:0.72rem;font-weight:700;">FACTORY</span>
+          <span style="font-weight:700;color:#e2e8f0;">WebDriverFactory.java</span>
+        </div>
+        <p style="font-size:0.78rem;color:#718096;margin-bottom:0.75rem;">Creates a WebDriver instance for the requested browser. Uses WebDriverManager to auto-download the correct driver binary. Supports headless mode.</p>
+        <div style="font-size:0.75rem;color:#a0aec0;">
+          ✔ Chrome (with headless support)<br>
+          ✔ Firefox (with headless support)<br>
+          ✔ Edge (with headless support)<br>
+          ✔ Reads headless.mode from config
+        </div>
+      </div>
+
+      <!-- ConfigManager -->
+      <div class="table-wrap" style="padding:1.25rem;">
+        <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.85rem;">
+          <span style="background:rgba(159,122,234,0.15);color:#9f7aea;padding:0.25rem 0.6rem;border-radius:6px;font-size:0.72rem;font-weight:700;">CONFIG</span>
+          <span style="font-weight:700;color:#e2e8f0;">ConfigManager.java</span>
+        </div>
+        <p style="font-size:0.78rem;color:#718096;margin-bottom:0.75rem;">Thread-safe singleton that reads <code style="color:#76e4f7">config.properties</code> once and provides typed getters. Uses double-checked locking so it's safe in parallel runs.</p>
+        <div style="font-size:0.75rem;color:#a0aec0;">
+          ✔ getBrowser() &nbsp; ✔ getImplicitWait()<br>
+          ✔ getExplicitWait() &nbsp; ✔ getPageLoadTimeout()<br>
+          ✔ isScreenshotOnFailure() &nbsp; ✔ isHeadless()<br>
+          ✔ getScreenshotPath()
+        </div>
+      </div>
+
+      <!-- ScreenshotUtils -->
+      <div class="table-wrap" style="padding:1.25rem;">
+        <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.85rem;">
+          <span style="background:rgba(237,100,166,0.15);color:#ed64a6;padding:0.25rem 0.6rem;border-radius:6px;font-size:0.72rem;font-weight:700;">UTIL</span>
+          <span style="font-weight:700;color:#e2e8f0;">ScreenshotUtils.java</span>
+        </div>
+        <p style="font-size:0.78rem;color:#718096;margin-bottom:0.75rem;">Captures the current browser screenshot and saves it as a PNG file. Called automatically by BaseTest when a test fails.</p>
+        <div style="font-size:0.75rem;color:#a0aec0;">
+          ✔ Auto-creates screenshots/ directory<br>
+          ✔ Filename = testName + timestamp + .png<br>
+          ✔ Returns saved file path<br>
+          ✔ Silent on error — never breaks the test
+        </div>
+      </div>
+
+      <!-- testng.xml -->
+      <div class="table-wrap" style="padding:1.25rem;">
+        <div style="display:flex;align-items:center;gap:0.6rem;margin-bottom:0.85rem;">
+          <span style="background:rgba(56,178,172,0.15);color:#38b2ac;padding:0.25rem 0.6rem;border-radius:6px;font-size:0.72rem;font-weight:700;">SUITE</span>
+          <span style="font-weight:700;color:#e2e8f0;">testng.xml</span>
+        </div>
+        <p style="font-size:0.78rem;color:#718096;margin-bottom:0.75rem;">Defines which tests to include/exclude, test order, browser parameter, and suite grouping. This is the single place to control what runs.</p>
+        <div style="font-size:0.75rem;color:#a0aec0;">
+          ✔ Google Search Tests suite<br>
+          ✔ Login Page Tests suite<br>
+          ✔ Smoke Tests suite<br>
+          ✔ Browser parameter passed to all tests
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── EXECUTION FLOW ── -->
+  <section id="flow" class="section">
+    <div class="section-header">
+      <div class="section-icon icon-green">🔄</div>
+      <div><h2>Execution Flow</h2><p>What happens step-by-step when you run mvn test</p></div>
+    </div>
+
+    <div style="margin-bottom:1.5rem;">
+      <p style="font-size:0.82rem;color:#718096;margin-bottom:1rem;">Maven → TestNG → Each Test Method:</p>
+      <div class="flow">
+        <div class="flow-step"><span class="num">1</span>Maven reads pom.xml + testng.xml</div>
+        <div class="flow-arrow">›</div>
+        <div class="flow-step"><span class="num">2</span>TestNG calls @BeforeMethod</div>
+        <div class="flow-arrow">›</div>
+        <div class="flow-step"><span class="num">3</span>ConfigManager loads config.properties</div>
+        <div class="flow-arrow">›</div>
+        <div class="flow-step"><span class="num">4</span>WebDriverFactory opens browser</div>
+        <div class="flow-arrow">›</div>
+        <div class="flow-step"><span class="num">5</span>@Test method runs</div>
+        <div class="flow-arrow">›</div>
+        <div class="flow-step"><span class="num">6</span>Page Object actions execute</div>
+        <div class="flow-arrow">›</div>
+        <div class="flow-step"><span class="num">7</span>Assert validates result</div>
+        <div class="flow-arrow">›</div>
+        <div class="flow-step"><span class="num">8</span>@AfterMethod: screenshot if fail, then driver.quit()</div>
+      </div>
+    </div>
+
+    <div class="code-block">
+<span class="cm">// Simplified view of what happens for LoginPageTest.testSuccessfulLogin</span>
+
+<span class="cm">// Step 2-4: BaseTest.setUp() fires automatically</span>
+<span class="kw">driver</span> = WebDriverFactory.<span class="fn">getDriver</span>(<span class="str">"chrome"</span>);   <span class="cm">// opens Chrome</span>
+
+<span class="cm">// Step 5: your test method</span>
+<span class="cls">LoginPage</span> loginPage = <span class="kw">new</span> <span class="cls">LoginPage</span>(driver);
+loginPage.<span class="fn">navigateToURL</span>(<span class="str">"https://the-internet.herokuapp.com/login"</span>);
+loginPage.<span class="fn">login</span>(<span class="str">"tomsmith"</span>, <span class="str">"SuperSecretPassword!"</span>);  <span class="cm">// waits built-in</span>
+Assert.<span class="fn">assertTrue</span>(loginPage.<span class="fn">getCurrentURL</span>().<span class="fn">contains</span>(<span class="str">"secure"</span>));
+
+<span class="cm">// Step 8: BaseTest.tearDown() fires automatically</span>
+driver.<span class="fn">quit</span>();   <span class="cm">// always runs, even if test failed</span>
+    </div>
+  </section>
+
+  <!-- ── TEST CASES ── -->
+  <section id="testcases" class="section">
+    <div class="section-header">
+      <div class="section-icon icon-green">✅</div>
+      <div><h2>Test Cases</h2><p>All test methods — active and excluded</p></div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Suite</th>
+            <th>Class</th>
+            <th>Method</th>
+            <th>Description</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="badge badge-google">Google</span></td>
+            <td style="font-family:monospace;font-size:0.76rem;color:#76e4f7">GoogleSearchTest</td>
+            <td style="font-family:monospace;font-size:0.76rem">testGooglePageTitle</td>
+            <td>Navigates to google.com, verifies page title contains "Google"</td>
+            <td><span class="badge badge-pass">✔ Active</span></td>
+          </tr>
+          <tr>
+            <td><span class="badge badge-google">Google</span></td>
+            <td style="font-family:monospace;font-size:0.76rem;color:#76e4f7">GoogleSearchTest</td>
+            <td style="font-family:monospace;font-size:0.76rem">testGoogleSearch</td>
+            <td>Verifies Google logo visible, searches "Selenium WebDriver", checks URL contains "search"</td>
+            <td><span class="badge badge-skip">⊘ Excluded</span></td>
+          </tr>
+          <tr>
+            <td><span class="badge badge-google">Google</span></td>
+            <td style="font-family:monospace;font-size:0.76rem;color:#76e4f7">GoogleSearchTest</td>
+            <td style="font-family:monospace;font-size:0.76rem">testSearchBox</td>
+            <td>Searches "Test Query", verifies search box value contains the query</td>
+            <td><span class="badge badge-skip">⊘ Excluded</span></td>
+          </tr>
+          <tr>
+            <td><span class="badge badge-login">Login</span></td>
+            <td style="font-family:monospace;font-size:0.76rem;color:#76e4f7">LoginPageTest</td>
+            <td style="font-family:monospace;font-size:0.76rem">testLoginPageDisplay</td>
+            <td>Navigates to login URL, verifies the username field is visible</td>
+            <td><span class="badge badge-pass">✔ Active</span></td>
+          </tr>
+          <tr>
+            <td><span class="badge badge-login">Login</span></td>
+            <td style="font-family:monospace;font-size:0.76rem;color:#76e4f7">LoginPageTest</td>
+            <td style="font-family:monospace;font-size:0.76rem">testSuccessfulLogin</td>
+            <td>Logs in with valid credentials (tomsmith), verifies redirect to /secure</td>
+            <td><span class="badge badge-pass">✔ Active</span></td>
+          </tr>
+          <tr>
+            <td><span class="badge badge-login">Login</span></td>
+            <td style="font-family:monospace;font-size:0.76rem;color:#76e4f7">LoginPageTest</td>
+            <td style="font-family:monospace;font-size:0.76rem">testLoginWithInvalidCredentials</td>
+            <td>Logs in with wrong credentials, verifies error message contains "invalid"</td>
+            <td><span class="badge badge-pass">✔ Active</span></td>
+          </tr>
+          <tr>
+            <td><span class="badge badge-login">Login</span></td>
+            <td style="font-family:monospace;font-size:0.76rem;color:#76e4f7">LoginPageTest</td>
+            <td style="font-family:monospace;font-size:0.76rem">testRememberMeCheckbox</td>
+            <td>Clicks Remember Me checkbox, verifies it is selected</td>
+            <td><span class="badge badge-skip">⊘ Disabled</span></td>
+          </tr>
+          <tr>
+            <td><span class="badge badge-login">Login</span></td>
+            <td style="font-family:monospace;font-size:0.76rem;color:#76e4f7">LoginPageTest</td>
+            <td style="font-family:monospace;font-size:0.76rem">testForgotPasswordLink</td>
+            <td>Clicks Forgot Password link, verifies URL navigates away</td>
+            <td><span class="badge badge-skip">⊘ Disabled</span></td>
+          </tr>
+          <tr>
+            <td><span class="badge badge-smoke">Smoke</span></td>
+            <td style="font-family:monospace;font-size:0.76rem;color:#76e4f7">LoginPageTest</td>
+            <td style="font-family:monospace;font-size:0.76rem">testLoginPageDisplay</td>
+            <td>Quick smoke check — login page loads correctly</td>
+            <td><span class="badge badge-pass">✔ Active</span></td>
+          </tr>
+          <tr>
+            <td><span class="badge badge-info">Data</span></td>
+            <td style="font-family:monospace;font-size:0.76rem;color:#76e4f7">DataDrivenTest</td>
+            <td style="font-family:monospace;font-size:0.76rem">testGoogleSearchDataDriven</td>
+            <td>@DataProvider example — searches 3 queries from hardcoded Object[][]</td>
+            <td><span class="badge badge-skip">⊘ Not in suite</span></td>
+          </tr>
+          <tr>
+            <td><span class="badge badge-info">Param</span></td>
+            <td style="font-family:monospace;font-size:0.76rem;color:#76e4f7">ParameterizedTest</td>
+            <td style="font-family:monospace;font-size:0.76rem">testWithParameters</td>
+            <td>@Parameters example — takes firstname/lastname from testng.xml and searches Google</td>
+            <td><span class="badge badge-skip">⊘ Not in suite</span></td>
+          </tr>
+          <tr>
+            <td><span class="badge badge-info">Param</span></td>
+            <td style="font-family:monospace;font-size:0.76rem;color:#76e4f7">ParameterizedTest</td>
+            <td style="font-family:monospace;font-size:0.76rem">testParameterizedSearch</td>
+            <td>@Parameters example — takes searchQuery and expectedKeyword from testng.xml</td>
+            <td><span class="badge badge-skip">⊘ Not in suite</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ── BASEPAGE API ── -->
+  <section id="basepage" class="section">
+    <div class="section-header">
+      <div class="section-icon icon-blue">📄</div>
+      <div><h2>BasePage API</h2><p>All methods available in every Page Object</p></div>
+    </div>
+    <div class="method-list">
+      <div class="method-item"><span class="method-sig">click(By locator)</span><span class="method-desc">Waits for element to be clickable, then clicks it</span></div>
+      <div class="method-item"><span class="method-sig">typeText(By locator, String text)</span><span class="method-desc">Waits for visibility, clears existing text, types new text</span></div>
+      <div class="method-item"><span class="method-sig">getText(By locator)</span><span class="method-desc">Waits for visibility, returns the element's visible text</span></div>
+      <div class="method-item"><span class="method-sig">getAttribute(By locator, String attr)</span><span class="method-desc">Returns the value of the given HTML attribute</span></div>
+      <div class="method-item"><span class="method-sig">isElementDisplayed(By locator)</span><span class="method-desc">Returns true/false — never throws exception if not found</span></div>
+      <div class="method-item"><span class="method-sig">isElementSelected(By locator)</span><span class="method-desc">Returns true/false for checkboxes and radio buttons</span></div>
+      <div class="method-item"><span class="method-sig">navigateToURL(String url)</span><span class="method-desc">Navigates to the specified URL</span></div>
+      <div class="method-item"><span class="method-sig">getCurrentURL()</span><span class="method-desc">Returns the current browser URL as a string</span></div>
+      <div class="method-item"><span class="method-sig">getPageTitle()</span><span class="method-desc">Returns the current page's &lt;title&gt; text</span></div>
+      <div class="method-item"><span class="method-sig">waitForUrlContains(String text)</span><span class="method-desc">Blocks until the URL contains the given text (explicit wait)</span></div>
+      <div class="method-item"><span class="method-sig">scrollToElement(By locator)</span><span class="method-desc">Scrolls the element into view using JavaScript</span></div>
+      <div class="method-item"><span class="method-sig">jsClick(By locator)</span><span class="method-desc">Clicks via JavaScript — useful for hidden or overlapping elements</span></div>
+    </div>
+  </section>
+
+  <!-- ── CONFIGURATION ── -->
+  <section id="config" class="section">
+    <div class="section-header">
+      <div class="section-icon icon-orange">⚙️</div>
+      <div><h2>Configuration Reference</h2><p>src/test/resources/properties/config.properties</p></div>
+    </div>
+    <div class="table-wrap">
+      <div class="config-item">
+        <span class="config-key">browser</span>
+        <span class="config-val"><strong>chrome</strong>Options: chrome · firefox · edge. Can be overridden at runtime with -Dbrowser=firefox</span>
+      </div>
+      <div class="config-item">
+        <span class="config-key">headless.mode</span>
+        <span class="config-val"><strong>false</strong>Set to true to run without opening a browser window. Useful for CI/CD pipelines.</span>
+      </div>
+      <div class="config-item">
+        <span class="config-key">implicit.wait</span>
+        <span class="config-val"><strong>10 (seconds)</strong>How long WebDriver waits for an element before throwing NoSuchElementException.</span>
+      </div>
+      <div class="config-item">
+        <span class="config-key">explicit.wait</span>
+        <span class="config-val"><strong>20 (seconds)</strong>Used by WebDriverWait in BasePage for all click/type/getText actions.</span>
+      </div>
+      <div class="config-item">
+        <span class="config-key">pageload.wait</span>
+        <span class="config-val"><strong>30 (seconds)</strong>Maximum time to wait for a full page load before throwing TimeoutException.</span>
+      </div>
+      <div class="config-item">
+        <span class="config-key">screenshot.on.failure</span>
+        <span class="config-val"><strong>true</strong>When true, BaseTest automatically captures a screenshot when any test fails.</span>
+      </div>
+      <div class="config-item">
+        <span class="config-key">screenshot.path</span>
+        <span class="config-val"><strong>screenshots/</strong>Folder where failure screenshots are saved. Created automatically if it doesn't exist.</span>
+      </div>
+      <div class="config-item">
+        <span class="config-key">app.url</span>
+        <span class="config-val"><strong>https://www.google.com</strong>Base application URL. Available via ConfigManager.getApplicationURL().</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── HOW TO RUN ── -->
+  <section id="howtorun" class="section">
+    <div class="section-header">
+      <div class="section-icon icon-green">▶️</div>
+      <div><h2>How to Run</h2><p>Command line and IntelliJ</p></div>
+    </div>
+    <div class="two-col">
+      <div>
+        <p style="font-size:0.82rem;color:#a0aec0;margin-bottom:0.75rem;font-weight:600;">Terminal Commands</p>
+        <div class="code-block" style="margin-bottom:0.75rem;">
+<span class="cm"># Run all tests</span>
+mvn test
+
+<span class="cm"># Clean build + run</span>
+mvn clean test
+
+<span class="cm"># Headless (no browser window)</span>
+mvn test -Dheadless.mode=true
+
+<span class="cm"># Different browser</span>
+mvn test -Dbrowser=firefox
+
+<span class="cm"># Single test class</span>
+mvn test -Dtest=LoginPageTest
+
+<span class="cm"># Single test method</span>
+mvn test -Dtest=LoginPageTest#testSuccessfulLogin
+        </div>
+      </div>
+      <div>
+        <p style="font-size:0.82rem;color:#a0aec0;margin-bottom:0.75rem;font-weight:600;">IntelliJ IDEA</p>
+        <div style="display:flex;flex-direction:column;gap:0.6rem;">
+          <div style="background:#1a2035;border:1px solid #2d3748;border-radius:8px;padding:0.75rem;">
+            <div style="font-size:0.78rem;color:#48bb78;font-weight:600;margin-bottom:0.3rem;">Import Project</div>
+            <div style="font-size:0.75rem;color:#718096;">File → Open → select HydraHybridFramework folder → Open as Project → wait for Maven sync</div>
+          </div>
+          <div style="background:#1a2035;border:1px solid #2d3748;border-radius:8px;padding:0.75rem;">
+            <div style="font-size:0.78rem;color:#f6ad55;font-weight:600;margin-bottom:0.3rem;">Set SSL VM Options (corporate network)</div>
+            <div style="font-size:0.75rem;color:#718096;">Settings → Build Tools → Maven → Runner → VM Options:<br>
+            <code style="color:#76e4f7;font-size:0.72rem">-Djavax.net.ssl.trustStore=C:/Users/&lt;you&gt;/.m2/custom-cacerts -Djavax.net.ssl.trustStorePassword=changeit</code></div>
+          </div>
+          <div style="background:#1a2035;border:1px solid #2d3748;border-radius:8px;padding:0.75rem;">
+            <div style="font-size:0.78rem;color:#9f7aea;font-weight:600;margin-bottom:0.3rem;">Run Tests</div>
+            <div style="font-size:0.75rem;color:#718096;">
+              Right-click <code style="color:#76e4f7">testng.xml</code> → Run (full suite)<br>
+              Right-click any test class → Run (single class)<br>
+              Green arrow next to method → Run (single test)
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── HOW TO EXTEND ── -->
+  <section id="extend" class="section">
+    <div class="section-header">
+      <div class="section-icon icon-purple">➕</div>
+      <div><h2>How to Extend</h2><p>Adding new pages and tests — the standard pattern</p></div>
+    </div>
+    <div class="two-col">
+      <div>
+        <p style="font-size:0.82rem;color:#a0aec0;margin-bottom:0.75rem;font-weight:600;">1. Create a Page Object</p>
+        <div class="code-block">
+<span class="kw">package</span> com.hydra.pages;
+
+<span class="kw">import</span> org.openqa.selenium.By;
+<span class="kw">import</span> org.openqa.selenium.WebDriver;
+<span class="kw">import</span> com.hydra.base.BasePage;
+
+<span class="kw">public class</span> <span class="cls">DashboardPage</span> <span class="kw">extends</span> <span class="cls">BasePage</span> {
+
+  <span class="cm">// Define locators here</span>
+  <span class="kw">private</span> By welcomeMsg = By.<span class="fn">id</span>(<span class="str">"welcome"</span>);
+  <span class="kw">private</span> By logoutBtn  = By.<span class="fn">id</span>(<span class="str">"logout"</span>);
+
+  <span class="kw">public</span> <span class="cls">DashboardPage</span>(WebDriver driver) {
+    <span class="kw">super</span>(driver);
+  }
+
+  <span class="kw">public</span> String <span class="fn">getWelcomeText</span>() {
+    <span class="kw">return</span> <span class="fn">getText</span>(welcomeMsg);
+  }
+
+  <span class="kw">public void</span> <span class="fn">clickLogout</span>() {
+    <span class="fn">click</span>(logoutBtn);
+    <span class="fn">waitForUrlContains</span>(<span class="str">"login"</span>);
+  }
+}
+        </div>
+      </div>
+      <div>
+        <p style="font-size:0.82rem;color:#a0aec0;margin-bottom:0.75rem;font-weight:600;">2. Create a Test Class</p>
+        <div class="code-block">
+<span class="kw">package</span> com.hydra.tests;
+
+<span class="kw">import</span> com.hydra.base.BaseTest;
+<span class="kw">import</span> com.hydra.pages.DashboardPage;
+<span class="kw">import</span> org.testng.Assert;
+<span class="kw">import</span> org.testng.annotations.Test;
+
+<span class="kw">public class</span> <span class="cls">DashboardTest</span> <span class="kw">extends</span> <span class="cls">BaseTest</span> {
+
+  <span class="an">@Test</span>(priority = 1)
+  <span class="kw">public void</span> <span class="fn">testDashboardLoads</span>() {
+    <span class="cls">DashboardPage</span> page =
+      <span class="kw">new</span> <span class="cls">DashboardPage</span>(driver);
+    page.<span class="fn">navigateToURL</span>(<span class="str">"https://app.com/dash"</span>);
+    Assert.<span class="fn">assertTrue</span>(
+      page.<span class="fn">getWelcomeText</span>().<span class="fn">contains</span>(<span class="str">"Welcome"</span>)
+    );
+  }
+}
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:1rem;padding:1rem 1.25rem;background:#161b27;border:1px solid rgba(72,187,120,0.3);border-radius:10px;">
+      <p style="font-size:0.82rem;color:#68d391;">
+        <strong>3. Register in testng.xml</strong> — add a &lt;test&gt; block pointing to your new class and it will be included in the next run.
+      </p>
+    </div>
+  </section>
+
+  <!-- ── OUTPUTS ── -->
+  <section id="outputs" class="section">
+    <div class="section-header">
+      <div class="section-icon icon-teal">📋</div>
+      <div><h2>Framework Outputs</h2><p>What gets generated after every test run</p></div>
+    </div>
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-icon">📄</div>
+        <h3>test_execution.log</h3>
+        <p>All log messages from every test run. Location: <code style="color:#76e4f7">logs/</code></p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔴</div>
+        <h3>test_errors.log</h3>
+        <p>ERROR level messages only — quick view of what failed. Location: <code style="color:#76e4f7">logs/</code></p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔄</div>
+        <h3>test_rolling.log</h3>
+        <p>Rotates daily or at 10MB. Keeps last 10 files. Location: <code style="color:#76e4f7">logs/</code></p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📸</div>
+        <h3>Failure Screenshots</h3>
+        <p>PNG captured on any test failure. Format: <code style="color:#76e4f7">testName_timestamp.png</code></p>
+      </div>
+      <div class="card">
+        <div class="card-icon">📊</div>
+        <h3>TestNG Report</h3>
+        <p>HTML report at <code style="color:#76e4f7">target/surefire-reports/index.html</code></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <div class="footer">
+    Hydra Hybrid Framework &nbsp;·&nbsp; v1.0.0 &nbsp;·&nbsp; March 2026 &nbsp;·&nbsp;
+    Java 11 + Selenium 4.15.0 + TestNG 7.7.1
+  </div>
+
+</main>
+
+<script>
+  // Highlight active nav item on scroll
+  const sections = document.querySelectorAll('section[id], .hero[id]');
+  const navItems = document.querySelectorAll('.nav-item');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 120) current = s.id;
+    });
+    navItems.forEach(n => {
+      n.classList.toggle('active', n.getAttribute('href') === '#' + current);
+    });
+  });
+</script>
+</body>
+</html>

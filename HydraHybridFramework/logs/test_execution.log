@@ -1,0 +1,667 @@
+2026-03-28 13:02:09.534 [TestNG-test=Google Search Tests-1] INFO  com.hydra.config.ConfigManager - Configuration file loaded successfully from: src/test/resources/properties/config.properties
+2026-03-28 13:02:09.536 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:02:09.536 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:02:09.536 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:02:17.607 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:02:17.655 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:02:17.656 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Implicit wait: 10 seconds
+2026-03-28 13:02:17.657 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Page load timeout: 30 seconds
+2026-03-28 13:02:17.662 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:02:17.663 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:02:17.664 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:02:20.417 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:02:20.492 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:02:20.503 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testGoogleSearch
+2026-03-28 13:02:20.859 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BasePage - Navigated to URL: https://www.google.com
+2026-03-28 13:02:20.870 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Navigated to Google
+2026-03-28 13:02:31.901 [TestNG-test=Google Search Tests-1] WARN  com.hydra.base.BasePage - Element not displayed: By.xpath: //button[contains(text(), 'Accept all')]
+2026-03-28 13:02:32.072 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BasePage - Element displayed check: By.id: hplogo - true
+2026-03-28 13:02:32.077 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Google logo is displayed
+2026-03-28 13:02:32.077 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BasePage - Waiting for element to be visible: By.name: q
+2026-03-28 13:02:32.886 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BasePage - Typed text 'Selenium WebDriver' into element: By.name: q
+2026-03-28 13:02:32.887 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BasePage - Waiting for element to be clickable: By.name: btnK
+2026-03-28 13:02:36.037 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BasePage - Clicked on element: By.name: btnK
+2026-03-28 13:02:36.039 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BasePage - Searched for: Selenium WebDriver
+2026-03-28 13:02:36.040 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Search performed for: Selenium WebDriver
+2026-03-28 13:02:38.976 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BasePage - Current URL: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fsafe%3Dactive%26q%3DSelenium%2BWebDriver%26sca_esv%3D8382a0438d800e4e%26source%3Dhp%26ei%3DBITHafXTJfSMseMP8M2DsA4%26iflsig%3DAFdpzrgAAAAAaceSFFBYrx-QLNjVw_eLP9hBSl34uf15%26ved%3D0ahUKEwj15b3xicKTAxV0RmwGHfDmAOYQ4dUDCCg%26oq%3DSelenium%2BWebDriver%26gs_lp%3DEgdnd3Mtd2l6IhJTZWxlbml1bSBXZWJEcml2ZXIyCBAAGIAEGLEDMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAESOYXUABYZHAAeACQAQCYAbsGoAHlGKoBAzYtNLgBDMgBAPgBAZgCBKACqhmYAwCSBwU1LTEuM6AH4BayBwU1LTEuM7gHqhnCBwcyLTIuMS4xyAczgAgA%26sclient%3Dgws-wiz%26sei%3DE4THaeOSOu65seMP49fYsQs%26safe%3Dactive&q=EgSnZ7xRGJSIns4GIjAizuq7U04JmfCGfS1uRSq0nG_n9ZyGZz5QdNca7UNFcvyPtL-s9Gt0pz_NdRZZwF0yAVJaAUM
+2026-03-28 13:02:38.977 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Search results page displayed successfully
+2026-03-28 13:02:38.978 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testGoogleSearch
+2026-03-28 13:02:38.987 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:02:38.988 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Test Execution Finished
+2026-03-28 13:02:38.989 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Test Status: 1
+2026-03-28 13:02:38.989 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Test PASSED: testGoogleSearch
+2026-03-28 13:02:38.990 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:02:40.839 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.WebDriverFactory - WebDriver closed successfully
+2026-03-28 13:02:40.840 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - WebDriver closed successfully
+2026-03-28 13:02:40.841 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:02:40.841 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:02:40.843 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:02:43.630 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:02:43.660 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:02:43.660 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Implicit wait: 10 seconds
+2026-03-28 13:02:43.661 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Page load timeout: 30 seconds
+2026-03-28 13:02:43.662 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:02:43.665 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:02:43.667 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:02:46.494 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:02:46.527 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:02:46.531 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testGooglePageTitle
+2026-03-28 13:02:48.521 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BasePage - Navigated to URL: https://www.google.com
+2026-03-28 13:02:48.714 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:02:48.715 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Test Execution Finished
+2026-03-28 13:02:48.715 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Test Status: 2
+2026-03-28 13:02:48.716 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testGooglePageTitle
+2026-03-28 13:02:48.717 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Failure Message: null
+2026-03-28 13:02:48.800 [TestNG-test=Google Search Tests-1] ERROR com.hydra.utils.ScreenshotUtils - Failed to capture screenshot: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.154)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [6ab6ef8b3c1de60bb71c60afb52b3f3d, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63849}, goog:processID: 5328, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63849/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6ab6ef8b3c1de60bb71c60afb52b3f3d
+2026-03-28 13:02:48.808 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Screenshot taken: null
+2026-03-28 13:02:48.809 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:02:49.455 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.WebDriverFactory - WebDriver closed successfully
+2026-03-28 13:02:49.456 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - WebDriver closed successfully
+2026-03-28 13:02:49.458 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:02:49.458 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:02:49.458 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:02:52.156 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:02:52.171 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:02:52.171 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Implicit wait: 10 seconds
+2026-03-28 13:02:52.172 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Page load timeout: 30 seconds
+2026-03-28 13:02:52.173 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:02:52.174 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:02:52.174 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:02:55.224 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:02:55.244 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:02:55.249 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testClearSearchBox
+2026-03-28 13:02:55.641 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BasePage - Navigated to URL: https://www.google.com
+2026-03-28 13:03:02.742 [TestNG-test=Google Search Tests-1] WARN  com.hydra.base.BasePage - Element not displayed: By.xpath: //button[contains(text(), 'Accept all')]
+2026-03-28 13:03:02.742 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BasePage - Waiting for element to be visible: By.name: q
+2026-03-28 13:03:03.061 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BasePage - Element not visible: By.name: q
+2026-03-28 13:03:03.061 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BasePage - Failed to type text into element: By.name: q
+2026-03-28 13:03:03.063 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BasePage - Failed to search query: invalid session id
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0a4e4729faa24a85660740ee63f6a1fa, findElement {using=name, value=q}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59526}, goog:processID: 1192, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59526/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0a4e4729faa24a85660740ee63f6a1fa
+2026-03-28 13:03:03.065 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: testClearSearchBox - invalid session id
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0a4e4729faa24a85660740ee63f6a1fa, findElement {using=name, value=q}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59526}, goog:processID: 1192, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59526/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0a4e4729faa24a85660740ee63f6a1fa
+2026-03-28 13:03:03.066 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:03.066 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Test Execution Finished
+2026-03-28 13:03:03.068 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Test Status: 2
+2026-03-28 13:03:03.068 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testClearSearchBox
+2026-03-28 13:03:03.068 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Failure Message: invalid session id
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0a4e4729faa24a85660740ee63f6a1fa, findElement {using=name, value=q}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59526}, goog:processID: 1192, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59526/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0a4e4729faa24a85660740ee63f6a1fa
+2026-03-28 13:03:03.072 [TestNG-test=Google Search Tests-1] ERROR com.hydra.utils.ScreenshotUtils - Failed to capture screenshot: invalid session id
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0a4e4729faa24a85660740ee63f6a1fa, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59526}, goog:processID: 1192, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59526/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0a4e4729faa24a85660740ee63f6a1fa
+2026-03-28 13:03:03.072 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Screenshot taken: null
+2026-03-28 13:03:03.074 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:03.102 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.WebDriverFactory - WebDriver closed successfully
+2026-03-28 13:03:03.102 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - WebDriver closed successfully
+2026-03-28 13:03:03.286 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:03.286 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:03:03.286 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:05.754 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:03:05.768 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:03:05.768 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Implicit wait: 10 seconds
+2026-03-28 13:03:05.768 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Page load timeout: 30 seconds
+2026-03-28 13:03:05.770 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:05.770 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:03:05.772 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:08.655 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:03:08.726 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:03:08.730 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginPageDisplay
+2026-03-28 13:03:09.860 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BasePage - Navigated to URL: https://example.com/login
+2026-03-28 13:03:09.861 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Navigated to login page
+2026-03-28 13:03:20.051 [TestNG-test=Login Page Tests-1] WARN  com.hydra.base.BasePage - Element not displayed: By.id: username
+2026-03-28 13:03:20.066 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:20.067 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Test Execution Finished
+2026-03-28 13:03:20.067 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Test Status: 2
+2026-03-28 13:03:20.067 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testLoginPageDisplay
+2026-03-28 13:03:20.068 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Failure Message: Login page should be displayed expected [true] but found [false]
+2026-03-28 13:03:20.456 [TestNG-test=Login Page Tests-1] INFO  com.hydra.utils.ScreenshotUtils - Screenshot captured successfully: screenshots/\testLoginPageDisplay_1774683200069_28-03-2026_13-03-20.png
+2026-03-28 13:03:20.458 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Screenshot taken: screenshots/\testLoginPageDisplay_1774683200069_28-03-2026_13-03-20.png
+2026-03-28 13:03:20.458 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:24.624 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.WebDriverFactory - WebDriver closed successfully
+2026-03-28 13:03:24.625 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - WebDriver closed successfully
+2026-03-28 13:03:24.626 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:24.627 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:03:24.627 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:27.611 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:03:27.645 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:03:27.646 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Implicit wait: 10 seconds
+2026-03-28 13:03:27.646 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Page load timeout: 30 seconds
+2026-03-28 13:03:27.650 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:27.652 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:03:27.652 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:31.005 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:03:31.075 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:03:31.087 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testSuccessfulLogin
+2026-03-28 13:03:32.215 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BasePage - Navigated to URL: https://example.com/login
+2026-03-28 13:03:32.215 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BasePage - Waiting for element to be visible: By.id: username
+2026-03-28 13:03:40.731 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BasePage - Element not visible: By.id: username
+2026-03-28 13:03:40.732 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BasePage - Failed to type text into element: By.id: username
+2026-03-28 13:03:40.733 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: testSuccessfulLogin - invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=146.0.7680.154)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [25c099ca59be17c4db41069b11183df1, findElement {using=id, value=username}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52640}, goog:processID: 26836, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52640/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 25c099ca59be17c4db41069b11183df1
+2026-03-28 13:03:40.739 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:40.739 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Test Execution Finished
+2026-03-28 13:03:40.739 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Test Status: 2
+2026-03-28 13:03:40.740 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testSuccessfulLogin
+2026-03-28 13:03:40.740 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Failure Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=146.0.7680.154)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [25c099ca59be17c4db41069b11183df1, findElement {using=id, value=username}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52640}, goog:processID: 26836, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52640/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 25c099ca59be17c4db41069b11183df1
+2026-03-28 13:03:41.061 [TestNG-test=Login Page Tests-1] ERROR com.hydra.utils.ScreenshotUtils - Failed to capture screenshot: invalid session id
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [25c099ca59be17c4db41069b11183df1, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52640}, goog:processID: 26836, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52640/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 25c099ca59be17c4db41069b11183df1
+2026-03-28 13:03:41.061 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Screenshot taken: null
+2026-03-28 13:03:41.062 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:41.092 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.WebDriverFactory - WebDriver closed successfully
+2026-03-28 13:03:41.094 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - WebDriver closed successfully
+2026-03-28 13:03:41.095 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:41.095 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:03:41.096 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:44.536 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:03:44.596 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:03:44.596 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Implicit wait: 10 seconds
+2026-03-28 13:03:44.598 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Page load timeout: 30 seconds
+2026-03-28 13:03:44.598 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:44.600 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:03:44.600 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:47.953 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:03:48.002 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:03:48.004 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginWithInvalidCredentials
+2026-03-28 13:03:49.229 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BasePage - Navigated to URL: https://example.com/login
+2026-03-28 13:03:49.230 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BasePage - Waiting for element to be visible: By.id: username
+2026-03-28 13:03:53.341 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BasePage - Element not visible: By.id: username
+2026-03-28 13:03:53.342 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BasePage - Failed to type text into element: By.id: username
+2026-03-28 13:03:53.343 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: testLoginWithInvalidCredentials - invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=146.0.7680.154)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [8abd1907945578c97086e4ca95978427, findElement {using=id, value=username}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50527}, goog:processID: 19564, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50527/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8abd1907945578c97086e4ca95978427
+2026-03-28 13:03:53.346 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:53.346 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Test Execution Finished
+2026-03-28 13:03:53.347 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Test Status: 2
+2026-03-28 13:03:53.347 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testLoginWithInvalidCredentials
+2026-03-28 13:03:53.348 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Failure Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=146.0.7680.154)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [8abd1907945578c97086e4ca95978427, findElement {using=id, value=username}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50527}, goog:processID: 19564, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50527/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8abd1907945578c97086e4ca95978427
+2026-03-28 13:03:53.726 [TestNG-test=Login Page Tests-1] ERROR com.hydra.utils.ScreenshotUtils - Failed to capture screenshot: invalid session id
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [8abd1907945578c97086e4ca95978427, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50527}, goog:processID: 19564, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50527/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 8abd1907945578c97086e4ca95978427
+2026-03-28 13:03:53.727 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Screenshot taken: null
+2026-03-28 13:03:53.727 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:53.812 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.WebDriverFactory - WebDriver closed successfully
+2026-03-28 13:03:53.813 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - WebDriver closed successfully
+2026-03-28 13:03:53.818 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:53.820 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:03:53.821 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:56.838 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:03:56.849 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:03:56.850 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Implicit wait: 10 seconds
+2026-03-28 13:03:56.850 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Page load timeout: 30 seconds
+2026-03-28 13:03:56.851 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:56.851 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:03:56.851 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:03:59.957 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:03:59.973 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:03:59.975 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testRememberMeCheckbox
+2026-03-28 13:04:01.045 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BasePage - Navigated to URL: https://example.com/login
+2026-03-28 13:04:01.046 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BasePage - Waiting for element to be clickable: By.id: remember_me
+2026-03-28 13:04:02.936 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BasePage - Element not clickable: By.id: remember_me
+2026-03-28 13:04:02.936 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BasePage - Failed to click on element: By.id: remember_me
+2026-03-28 13:04:02.936 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: testRememberMeCheckbox - invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=146.0.7680.154)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b124ffcf83af2198cedceeb70891178c, findElement {using=id, value=remember_me}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55244}, goog:processID: 19068, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55244/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b124ffcf83af2198cedceeb70891178c
+2026-03-28 13:04:02.938 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:04:02.938 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Test Execution Finished
+2026-03-28 13:04:02.938 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Test Status: 2
+2026-03-28 13:04:02.938 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testRememberMeCheckbox
+2026-03-28 13:04:02.940 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Failure Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=146.0.7680.154)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b124ffcf83af2198cedceeb70891178c, findElement {using=id, value=remember_me}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55244}, goog:processID: 19068, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55244/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b124ffcf83af2198cedceeb70891178c
+2026-03-28 13:04:03.201 [TestNG-test=Login Page Tests-1] ERROR com.hydra.utils.ScreenshotUtils - Failed to capture screenshot: invalid session id
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b124ffcf83af2198cedceeb70891178c, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55244}, goog:processID: 19068, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55244/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b124ffcf83af2198cedceeb70891178c
+2026-03-28 13:04:03.201 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Screenshot taken: null
+2026-03-28 13:04:03.201 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:04:03.231 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.WebDriverFactory - WebDriver closed successfully
+2026-03-28 13:04:03.233 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - WebDriver closed successfully
+2026-03-28 13:04:03.233 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:04:03.235 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:04:03.235 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:04:05.826 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:04:05.849 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:04:05.850 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Implicit wait: 10 seconds
+2026-03-28 13:04:05.850 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Page load timeout: 30 seconds
+2026-03-28 13:04:05.861 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:04:05.863 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:04:05.869 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:04:08.970 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:04:09.032 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:04:09.032 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testForgotPasswordLink
+2026-03-28 13:04:10.247 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BasePage - Navigated to URL: https://example.com/login
+2026-03-28 13:04:10.248 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BasePage - Waiting for element to be clickable: By.linkText: Forgot Password
+2026-03-28 13:04:10.830 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BasePage - Element not clickable: By.linkText: Forgot Password
+2026-03-28 13:04:10.830 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BasePage - Failed to click on element: By.linkText: Forgot Password
+2026-03-28 13:04:10.830 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: testForgotPasswordLink - invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=146.0.7680.154)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0b9bde1138bbcaf6bccdb1fd33634c76, findElement {using=link text, value=Forgot Password}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55102}, goog:processID: 8368, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55102/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0b9bde1138bbcaf6bccdb1fd33634c76
+2026-03-28 13:04:10.832 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:04:10.834 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Test Execution Finished
+2026-03-28 13:04:10.834 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Test Status: 2
+2026-03-28 13:04:10.834 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testForgotPasswordLink
+2026-03-28 13:04:10.834 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Failure Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=146.0.7680.154)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0b9bde1138bbcaf6bccdb1fd33634c76, findElement {using=link text, value=Forgot Password}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55102}, goog:processID: 8368, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55102/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0b9bde1138bbcaf6bccdb1fd33634c76
+2026-03-28 13:04:11.068 [TestNG-test=Login Page Tests-1] ERROR com.hydra.utils.ScreenshotUtils - Failed to capture screenshot: invalid session id
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '19.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0b9bde1138bbcaf6bccdb1fd33634c76, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.154, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\AVINMALI\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55102}, goog:processID: 8368, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55102/devtoo..., se:cdpVersion: 146.0.7680.154, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0b9bde1138bbcaf6bccdb1fd33634c76
+2026-03-28 13:04:11.068 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Screenshot taken: null
+2026-03-28 13:04:11.068 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:04:11.097 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.WebDriverFactory - WebDriver closed successfully
+2026-03-28 13:04:11.097 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - WebDriver closed successfully
+2026-03-28 13:04:11.127 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:04:11.127 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:04:11.127 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:04:14.103 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:04:14.146 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:04:14.148 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Implicit wait: 10 seconds
+2026-03-28 13:04:14.148 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Page load timeout: 30 seconds
+2026-03-28 13:04:14.150 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:04:14.150 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:04:14.150 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:04:17.247 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:04:17.278 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:04:17.278 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testGoogleSearch
+2026-03-28 13:04:18.916 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BasePage - Navigated to URL: https://www.google.com
+2026-03-28 13:04:18.916 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Navigated to Google
+2026-03-28 13:04:29.085 [TestNG-test=Smoke Tests-1] WARN  com.hydra.base.BasePage - Element not displayed: By.xpath: //button[contains(text(), 'Accept all')]
+2026-03-28 13:04:29.341 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BasePage - Element displayed check: By.id: hplogo - true
+2026-03-28 13:04:29.342 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Google logo is displayed
+2026-03-28 13:04:29.342 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BasePage - Waiting for element to be visible: By.name: q
+2026-03-28 13:04:32.205 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BasePage - Typed text 'Selenium WebDriver' into element: By.name: q
+2026-03-28 13:04:32.207 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BasePage - Waiting for element to be clickable: By.name: btnK
+2026-03-28 13:04:34.524 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BasePage - Clicked on element: By.name: btnK
+2026-03-28 13:04:34.525 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BasePage - Searched for: Selenium WebDriver
+2026-03-28 13:04:34.525 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Search performed for: Selenium WebDriver
+2026-03-28 13:04:36.859 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BasePage - Current URL: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fsafe%3Dactive%26q%3DSelenium%2BWebDriver%26sca_esv%3D8382a0438d800e4e%26source%3Dhp%26ei%3DeYTHaeu7JLbf2roP2cq1mQE%26iflsig%3DAFdpzrgAAAAAaceSiQN9sFiA6XtFAE1Dbwlxta9xXJ_F%26ved%3D0ahUKEwir3KGpisKTAxW2r1YBHVllLRMQ4dUDCCg%26oq%3DSelenium%2BWebDriver%26gs_lp%3DEgdnd3Mtd2l6IhJTZWxlbml1bSBXZWJEcml2ZXIyCBAAGIAEGLEDMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAESMwUUABYlwlwAHgAkAEAmAHQAaABgxSqAQYwLjE2LjG4AQzIAQD4AQGYAhGgAswVwgILEAAYgAQYsQMYgwHCAgsQLhiABBjRAxjHAcICDhAAGIAEGLEDGIMBGIoFwgIFEC4YgATCAg4QLhiABBixAxjRAxjHAcICCxAuGIAEGLEDGIMBwgIREC4YgAQYsQMY0QMYgwEYxwHCAggQLhiABBixA5gDAJIHBjAuMTYuMaAH-2qyBwYwLjE2LjG4B8wVwgcIMi0xMC42LjHIB58BgAgA%26sclient%3Dgws-wiz%26sei%3DiYTHaZmKJr7l4-EPy76X0AI%26safe%3Dactive&q=EgSnZ7xRGIqJns4GIjDQAGGwtGrGlXCt6a31q9DlL8eI1lnSu25l8rZnyoKjRP_kUy031G-I6-_r-qp_zU4yAVJaAUM
+2026-03-28 13:04:36.859 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Search results page displayed successfully
+2026-03-28 13:04:36.859 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testGoogleSearch
+2026-03-28 13:04:36.861 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:04:36.875 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Test Execution Finished
+2026-03-28 13:04:36.875 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Test Status: 1
+2026-03-28 13:04:36.877 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Test PASSED: testGoogleSearch
+2026-03-28 13:04:36.877 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:04:40.820 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.WebDriverFactory - WebDriver closed successfully
+2026-03-28 13:04:40.820 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - WebDriver closed successfully
+2026-03-28 13:04:40.823 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:04:40.823 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:04:40.823 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:04:43.196 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:04:43.251 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:04:43.252 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Implicit wait: 10 seconds
+2026-03-28 13:04:43.252 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Page load timeout: 30 seconds
+2026-03-28 13:04:43.260 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:04:43.260 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Starting test setup with browser: chrome
+2026-03-28 13:04:43.260 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:04:46.688 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.WebDriverFactory - Chrome driver initialized successfully
+2026-03-28 13:04:46.705 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - WebDriver initialized and configured successfully
+2026-03-28 13:04:46.707 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginPageDisplay
+2026-03-28 13:04:47.760 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BasePage - Navigated to URL: https://example.com/login
+2026-03-28 13:04:47.761 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Navigated to login page
+2026-03-28 13:04:57.973 [TestNG-test=Smoke Tests-1] WARN  com.hydra.base.BasePage - Element not displayed: By.id: username
+2026-03-28 13:04:57.977 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:04:57.978 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Test Execution Finished
+2026-03-28 13:04:57.978 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Test Status: 2
+2026-03-28 13:04:57.978 [TestNG-test=Smoke Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testLoginPageDisplay
+2026-03-28 13:04:57.979 [TestNG-test=Smoke Tests-1] ERROR com.hydra.base.BaseTest - Failure Message: Login page should be displayed expected [true] but found [false]
+2026-03-28 13:04:58.298 [TestNG-test=Smoke Tests-1] INFO  com.hydra.utils.ScreenshotUtils - Screenshot captured successfully: screenshots/\testLoginPageDisplay_1774683297979_28-03-2026_13-04-57.png
+2026-03-28 13:04:58.298 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Screenshot taken: screenshots/\testLoginPageDisplay_1774683297979_28-03-2026_13-04-57.png
+2026-03-28 13:04:58.298 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - ====================================
+2026-03-28 13:05:00.788 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.WebDriverFactory - WebDriver closed successfully
+2026-03-28 13:05:00.789 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - WebDriver closed successfully
+2026-03-29 13:38:47.482 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:38:56.442 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:38:58.919 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:39:01.509 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:39:03.903 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:39:06.146 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:39:08.215 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:39:10.799 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:39:13.186 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:39:15.360 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:39:43.414 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:39:46.843 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:39:49.084 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:39:51.379 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:39:53.684 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:39:55.939 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:39:58.363 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:40:00.707 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:40:03.012 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:40:05.260 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:41:18.769 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:41:47.783 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testGoogleSearch
+2026-03-29 13:41:48.432 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:41:54.853 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:42:10.989 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testSearchBox
+2026-03-29 13:42:11.531 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:42:16.772 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginPageDisplay
+2026-03-29 13:42:18.974 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Navigated to login page
+2026-03-29 13:42:19.015 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login page is displayed
+2026-03-29 13:42:19.015 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginPageDisplay
+2026-03-29 13:42:19.399 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:42:24.495 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testSuccessfulLogin
+2026-03-29 13:42:26.067 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login performed with valid credentials
+2026-03-29 13:42:28.111 [TestNG-test=Login Page Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testSuccessfulLogin
+2026-03-29 13:42:28.502 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:42:33.764 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginWithInvalidCredentials
+2026-03-29 13:42:35.514 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login attempted with invalid credentials
+2026-03-29 13:42:36.585 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginWithInvalidCredentials
+2026-03-29 13:42:36.929 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:42:42.055 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testParameterizedSearch
+2026-03-29 13:42:42.055 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Search Query: Selenium WebDriver
+2026-03-29 13:42:42.056 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Expected Keyword: Selenium
+2026-03-29 13:42:52.897 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: element not interactable
+  (Session info: chrome=146.0.7680.165)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2a56313e795a18a21b098c095296d8c0, sendKeysToElement {id=f.C7CF4A0252E2879624D40FC03B119823.d.85F645F91F32D6CDAC9C41B267DBEFE8.e.8, value=[Ljava.lang.CharSequence;@418e6aa5}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.165, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\dv4inrr\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60901}, goog:processID: 63224, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60901/devtoo..., se:cdpVersion: 146.0.7680.165, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (2a56313e795a18a21b098c095296d8c0)] -> name: q]
+Session ID: 2a56313e795a18a21b098c095296d8c0
+2026-03-29 13:42:52.899 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testParameterizedSearch
+2026-03-29 13:42:53.386 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:42:58.639 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testWithParameters
+2026-03-29 13:42:58.639 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - First Name: John
+2026-03-29 13:42:58.640 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Last Name: Doe
+2026-03-29 13:42:59.552 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: element not interactable
+  (Session info: chrome=146.0.7680.165)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [981e78d7db1de4e632f58c72024a9bf3, sendKeysToElement {id=f.A91D9177CFD4BE0E00ADF9FC55E69C25.d.6371E28F3C32069EEEC3977516778825.e.8, value=[Ljava.lang.CharSequence;@3803e8f1}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.165, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\dv4inrr\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59498}, goog:processID: 40716, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59498/devtoo..., se:cdpVersion: 146.0.7680.165, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (981e78d7db1de4e632f58c72024a9bf3)] -> name: q]
+Session ID: 981e78d7db1de4e632f58c72024a9bf3
+2026-03-29 13:42:59.554 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testWithParameters
+2026-03-29 13:43:00.166 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:43:26.164 [TestNG-test=Smoke Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testGoogleSearch
+2026-03-29 13:43:26.663 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:43:31.697 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginPageDisplay
+2026-03-29 13:43:33.450 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Navigated to login page
+2026-03-29 13:43:33.487 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Login page is displayed
+2026-03-29 13:43:33.487 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginPageDisplay
+2026-03-29 13:46:12.046 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:46:30.005 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testGoogleSearch
+2026-03-29 13:46:30.595 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:46:36.886 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:47:03.024 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testSearchBox
+2026-03-29 13:47:03.583 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:47:08.733 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginPageDisplay
+2026-03-29 13:47:10.475 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Navigated to login page
+2026-03-29 13:47:10.543 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login page is displayed
+2026-03-29 13:47:10.544 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginPageDisplay
+2026-03-29 13:47:11.047 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:47:16.129 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testSuccessfulLogin
+2026-03-29 13:47:17.758 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login performed with valid credentials
+2026-03-29 13:47:19.772 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testSuccessfulLogin
+2026-03-29 13:47:20.127 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:47:25.215 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginWithInvalidCredentials
+2026-03-29 13:47:26.894 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login attempted with invalid credentials
+2026-03-29 13:47:27.966 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginWithInvalidCredentials
+2026-03-29 13:47:28.321 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:47:33.367 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testParameterizedSearch
+2026-03-29 13:47:33.368 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Search Query: Selenium WebDriver
+2026-03-29 13:47:33.369 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Expected Keyword: Selenium
+2026-03-29 13:47:56.071 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED
+2026-03-29 13:47:56.454 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:48:01.477 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testWithParameters
+2026-03-29 13:48:01.478 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - First Name: John
+2026-03-29 13:48:01.478 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Last Name: Doe
+2026-03-29 13:48:12.404 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: element not interactable
+  (Session info: chrome=146.0.7680.165)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [0c721cb4320576c5f3fc713f9d2f838e, sendKeysToElement {id=f.E9EAEE20798D4F8F795E3FF8870E10AB.d.566522D42B4E27328FA2AADF660FFBD1.e.8, value=[Ljava.lang.CharSequence;@61e78680}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.165, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\dv4inrr\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58851}, goog:processID: 63516, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58851/devtoo..., se:cdpVersion: 146.0.7680.165, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (0c721cb4320576c5f3fc713f9d2f838e)] -> name: q]
+Session ID: 0c721cb4320576c5f3fc713f9d2f838e
+2026-03-29 13:48:12.406 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testWithParameters
+2026-03-29 13:48:12.950 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:48:39.025 [TestNG-test=Smoke Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testGoogleSearch
+2026-03-29 13:48:39.581 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:48:44.631 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginPageDisplay
+2026-03-29 13:48:46.337 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Navigated to login page
+2026-03-29 13:48:46.373 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Login page is displayed
+2026-03-29 13:48:46.373 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginPageDisplay
+2026-03-29 13:49:06.809 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:49:33.913 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testGoogleSearch
+2026-03-29 13:49:34.357 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:49:40.280 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:50:06.231 [TestNG-test=Google Search Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testSearchBox
+2026-03-29 13:50:06.755 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:50:11.286 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginPageDisplay
+2026-03-29 13:50:12.922 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Navigated to login page
+2026-03-29 13:50:12.951 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login page is displayed
+2026-03-29 13:50:12.952 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginPageDisplay
+2026-03-29 13:50:13.205 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:50:18.191 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testSuccessfulLogin
+2026-03-29 13:50:20.694 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login performed with valid credentials
+2026-03-29 13:50:22.710 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testSuccessfulLogin
+2026-03-29 13:50:23.112 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:50:29.111 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginWithInvalidCredentials
+2026-03-29 13:50:30.949 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login attempted with invalid credentials
+2026-03-29 13:50:32.059 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginWithInvalidCredentials
+2026-03-29 13:50:32.485 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:50:33.336 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:50:38.153 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testParameterizedSearch
+2026-03-29 13:50:38.154 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Search Query: Selenium WebDriver
+2026-03-29 13:50:38.154 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Expected Keyword: Selenium
+2026-03-29 13:50:40.704 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:50:44.162 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginPageDisplay
+2026-03-29 13:50:45.695 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Navigated to login page
+2026-03-29 13:50:45.758 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login page is displayed
+2026-03-29 13:50:45.758 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginPageDisplay
+2026-03-29 13:50:46.150 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:50:49.532 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testSuccessfulLogin
+2026-03-29 13:50:51.015 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login performed with valid credentials
+2026-03-29 13:50:53.030 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testSuccessfulLogin
+2026-03-29 13:50:53.392 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:50:56.787 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginWithInvalidCredentials
+2026-03-29 13:50:58.416 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login attempted with invalid credentials
+2026-03-29 13:50:59.504 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginWithInvalidCredentials
+2026-03-29 13:50:59.754 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: element not interactable
+  (Session info: chrome=146.0.7680.165)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [630ef1f53fd61294f2ae9b224adce3db, sendKeysToElement {id=f.B1EE1F485C85CB41D7F60BFD930FD4C6.d.888ADEE9129C442555D1680F9508A3AD.e.19, value=[Ljava.lang.CharSequence;@4584bcde}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.165, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\dv4inrr\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58749}, goog:processID: 30472, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58749/devtoo..., se:cdpVersion: 146.0.7680.165, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (630ef1f53fd61294f2ae9b224adce3db)] -> name: q]
+Session ID: 630ef1f53fd61294f2ae9b224adce3db
+2026-03-29 13:50:59.757 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testParameterizedSearch
+2026-03-29 13:51:00.022 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:51:00.444 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:51:06.357 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testWithParameters
+2026-03-29 13:51:06.358 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - First Name: John
+2026-03-29 13:51:06.358 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Last Name: Doe
+2026-03-29 13:51:06.519 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testParameterizedSearch
+2026-03-29 13:51:06.520 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Search Query: Selenium WebDriver
+2026-03-29 13:51:06.520 [TestNG-test=Parameterized Tests-1] INFO  com.hydra.base.BaseTest - Expected Keyword: Selenium
+2026-03-29 13:51:17.031 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: element not interactable
+  (Session info: chrome=146.0.7680.165)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [023118d59f2daf2ae0ae7a46ef76fba6, sendKeysToElement {id=f.41E127E763EE6FE8172A771059C23D6C.d.5EA6E80833EAB84CDA379B526FE89482.e.21, value=[Ljava.lang.CharSequence;@4d1c4342}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.165, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\dv4inrr\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52964}, goog:processID: 56904, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52964/devtoo..., se:cdpVersion: 146.0.7680.165, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (023118d59f2daf2ae0ae7a46ef76fba6)] -> name: q]
+Session ID: 023118d59f2daf2ae0ae7a46ef76fba6
+2026-03-29 13:51:17.033 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testWithParameters
+2026-03-29 13:51:17.547 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:51:27.631 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - TEST FAILED: element not interactable
+  (Session info: chrome=146.0.7680.165)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [847add93633bf253006a6f466a13dcfc, sendKeysToElement {id=f.C8C8ED1B45D7114F0CB4600919B82909.d.3436D4E74B8EE0F58B8C3D689BC22FD5.e.21, value=[Ljava.lang.CharSequence;@398414aa}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.165, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\dv4inrr\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50776}, goog:processID: 80304, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50776/devtoo..., se:cdpVersion: 146.0.7680.165, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (847add93633bf253006a6f466a13dcfc)] -> name: q]
+Session ID: 847add93633bf253006a6f466a13dcfc
+2026-03-29 13:51:27.638 [TestNG-test=Parameterized Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testParameterizedSearch
+2026-03-29 13:51:28.220 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:51:31.417 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginPageDisplay
+2026-03-29 13:51:32.420 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Navigated to login page
+2026-03-29 13:51:32.459 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Login page is displayed
+2026-03-29 13:51:32.459 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginPageDisplay
+2026-03-29 13:51:41.960 [TestNG-test=Smoke Tests-1] ERROR com.hydra.base.BaseTest - Test FAILED: testGoogleSearch
+2026-03-29 13:51:42.552 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:51:47.365 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginPageDisplay
+2026-03-29 13:51:48.525 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Navigated to login page
+2026-03-29 13:51:48.553 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Login page is displayed
+2026-03-29 13:51:48.554 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginPageDisplay
+2026-03-29 13:52:02.132 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:52:10.012 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:52:15.104 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginPageDisplay
+2026-03-29 13:52:16.608 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Navigated to login page
+2026-03-29 13:52:16.664 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login page is displayed
+2026-03-29 13:52:16.665 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginPageDisplay
+2026-03-29 13:52:17.005 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:52:22.516 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testSuccessfulLogin
+2026-03-29 13:52:24.440 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login performed with valid credentials
+2026-03-29 13:52:26.467 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testSuccessfulLogin
+2026-03-29 13:52:26.859 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:52:32.210 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginWithInvalidCredentials
+2026-03-29 13:52:34.317 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login attempted with invalid credentials
+2026-03-29 13:52:35.395 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginWithInvalidCredentials
+2026-03-29 13:52:35.774 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:52:40.991 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginPageDisplay
+2026-03-29 13:52:42.649 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Navigated to login page
+2026-03-29 13:52:42.683 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Login page is displayed
+2026-03-29 13:52:42.684 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginPageDisplay
+2026-03-29 13:58:42.934 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:58:51.142 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:58:56.585 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginPageDisplay
+2026-03-29 13:58:58.448 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Navigated to login page
+2026-03-29 13:58:58.498 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login page is displayed
+2026-03-29 13:58:58.498 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginPageDisplay
+2026-03-29 13:58:58.903 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:59:04.330 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testSuccessfulLogin
+2026-03-29 13:59:06.552 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login performed with valid credentials
+2026-03-29 13:59:08.572 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testSuccessfulLogin
+2026-03-29 13:59:09.001 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:59:14.140 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginWithInvalidCredentials
+2026-03-29 13:59:15.551 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login attempted with invalid credentials
+2026-03-29 13:59:16.620 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginWithInvalidCredentials
+2026-03-29 13:59:17.023 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 13:59:22.042 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginPageDisplay
+2026-03-29 13:59:23.306 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Navigated to login page
+2026-03-29 13:59:23.343 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Login page is displayed
+2026-03-29 13:59:23.344 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginPageDisplay
+2026-03-29 14:11:01.120 [TestNG-test=Google Search Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 14:11:05.625 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 14:11:08.219 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginPageDisplay
+2026-03-29 14:11:09.933 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Navigated to login page
+2026-03-29 14:11:09.990 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login page is displayed
+2026-03-29 14:11:09.990 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginPageDisplay
+2026-03-29 14:11:10.422 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 14:11:12.634 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testSuccessfulLogin
+2026-03-29 14:11:14.636 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login performed with valid credentials
+2026-03-29 14:11:14.649 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testSuccessfulLogin
+2026-03-29 14:11:15.096 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 14:11:17.151 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginWithInvalidCredentials
+2026-03-29 14:11:19.003 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - Login attempted with invalid credentials
+2026-03-29 14:11:19.073 [TestNG-test=Login Page Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginWithInvalidCredentials
+2026-03-29 14:11:19.518 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Starting test with browser: chrome
+2026-03-29 14:11:21.886 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - TEST STARTED: testLoginPageDisplay
+2026-03-29 14:11:22.124 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Navigated to login page
+2026-03-29 14:11:22.981 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - Login page is displayed
+2026-03-29 14:11:22.981 [TestNG-test=Smoke Tests-1] INFO  com.hydra.base.BaseTest - TEST PASSED: testLoginPageDisplay
